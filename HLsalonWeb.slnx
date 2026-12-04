@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../HlSalonweb.models/HlSalonweb.models.csproj" />
+  <Project Path="HLsalonWeb.csproj" />
+</Solution>
